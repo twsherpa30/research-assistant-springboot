@@ -1,0 +1,125 @@
+
+:root {
+    --bg: #f5f1e8;            
+    --surface: #fbf8f2;      
+    --text: #3f3a34;        
+    --muted-text: #6a6259;  
+    --accent: #a6783e;       
+    --accent-hover: #8f6936; 
+    --border: #e5ddcf;       
+    --shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 16px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.45;
+    -webkit-font-smoothing: antialiased;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.header {
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+}
+
+.header h2 {
+    margin: 0;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 8px 14px;
+    background-color: var(--accent);
+    color: #ffffff;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.03s ease;
+    box-shadow: var(--shadow);
+}
+
+button:hover {
+    background-color: var(--accent-hover);
+}
+
+button:active {
+    transform: scale(0.99);
+}
+
+button:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(166, 120, 62, 0.25);
+}
+
+.notes h3 {
+    margin: 0 0 6px;
+    font-size: 14px;
+    color: var(--muted-text);
+}
+
+.notes textarea {
+    width: 100%;
+    min-height: 180px;
+    padding: 10px 12px;
+    background-color: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    resize: vertical;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    margin-bottom: 10px;
+}
+
+.notes textarea::placeholder {
+    color: var(--muted-text);
+}
+
+.notes textarea:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(166, 120, 62, 0.20);
+}
+
+
+#results {
+    padding: 12px;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    margin-top: 12px;
+    box-shadow: var(--shadow);
+}
+
+
+.notes textarea::-webkit-scrollbar {
+    width: 8px;
+}
+
+.notes textarea::-webkit-scrollbar-thumb {
+    background-color: rgba(166, 120, 62, 0.35);
+    border-radius: 8px;
+}
+
+.notes textarea::-webkit-scrollbar-track {
+    background-color: transparent;
+}
